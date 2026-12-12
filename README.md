@@ -15,4 +15,4 @@
 
 ## Технологии
 
-Бот написан на Python с aiogram и aiosqlite. В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-app-py-f579.svg" alt="app.py" align="middle">](app.py) находятся обработчики меню, регистрация пользователей и проверка частоты обращений. В каталоге [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-image-019e.svg" alt="image" align="middle">](image/) лежат изображения для сообщений.
+Бот написан на Python с aiogram и aiosqlite. В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-app-py-f579.svg" alt="app.py" align="absmiddle">](app.py) находятся обработчики меню, регистрация пользователей и проверка частоты обращений. В каталоге [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-image-019e.svg" alt="image" align="absmiddle">](image/) лежат изображения для сообщений.
