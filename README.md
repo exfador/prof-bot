@@ -1,5 +1,3 @@
-![Бот-визитка](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-prof-bot.png)
-
 # Заявки на обратную связь в Telegram
 
 Клиент знакомится с условиями работы и просит связаться с ним. Бот передаёт администратору имя пользователя в Telegram.
